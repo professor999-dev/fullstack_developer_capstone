@@ -1,4 +1,4 @@
-# car-dealership-capstone
+# fullstack_developer_capstone
 
 ## Car Dealership Full-Stack Capstone Project (Django + React)
 
